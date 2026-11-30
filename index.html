@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Penthouse La Merced · Guía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lino:#F5F1E9;--papel:#FBF9F4;--tinta:#1E1E1B;--gris:#6E6A62;--linea:#E6DFD2;
+  --salvia:#6F8B74;--salvia-claro:#E4EAE2;--laton:#B08A45;--roble:#D8BC92;--rojo:#A4472A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;background:var(--lino);color:var(--tinta);font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
+.w{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+.serif{font-family:"Fraunces",Georgia,serif}
+
+/* cabecera */
+.cab{display:flex;align-items:center;justify-content:space-between}
+.logo{border:1.5px solid var(--tinta);border-radius:11px;padding:6px 12px 5px;text-align:center;line-height:1}
+.logo .p{font-size:9px;letter-spacing:.34em;font-weight:600;margin-right:-.34em}
+.logo .m{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:17px;margin-top:3px}
+.idioma{display:flex;background:var(--papel);border:1px solid var(--linea);border-radius:999px;padding:3px}
+.idioma button{border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--gris);padding:6px 12px;border-radius:999px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.idioma button[aria-pressed="true"]{background:var(--salvia);color:#fff}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:350;font-size:38px;line-height:1.05;margin-top:28px;letter-spacing:-.01em}
+h1 em{color:var(--salvia)}
+.sub{color:var(--gris);margin-top:8px}
+
+/* índice */
+.indice{display:flex;gap:8px;overflow-x:auto;margin:22px -16px 6px;padding:0 16px 4px;scrollbar-width:none}
+.indice::-webkit-scrollbar{display:none}
+.indice a{flex:none;text-decoration:none;color:var(--tinta);background:var(--papel);border:1px solid var(--linea);border-radius:999px;padding:7px 13px;font-size:14px}
+
+/* tarjetas */
+section{background:var(--papel);border:1px solid var(--linea);border-radius:16px;padding:20px 18px;margin-top:14px;scroll-margin-top:12px}
+section h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:22px;line-height:1.15;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ico{width:34px;height:34px;border-radius:50%;background:var(--salvia-claro);display:flex;align-items:center;justify-content:center;flex:none}
+.ico svg{width:18px;height:18px;stroke:var(--salvia);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+p+p,p+ul,ul+p{margin-top:10px}
+ul{list-style:none}
+ul.lista li{padding:9px 0 9px 18px;border-top:1px solid #EEE8DC;position:relative}
+ul.lista li:first-child{border-top:0;padding-top:0}
+ul.lista li:before{content:"";position:absolute;left:0;top:17px;width:7px;height:7px;border-radius:50%;background:var(--laton)}
+ul.lista li:first-child:before{top:8px}
+.nota{font-size:14px;color:var(--gris)}
+.horas{display:flex;gap:10px;margin-bottom:12px}
+.hora{flex:1;background:var(--lino);border-radius:12px;padding:12px 14px}
+.hora b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:30px;line-height:1}
+.hora span{font-size:14px;color:var(--gris)}
+.boton{display:inline-flex;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--tinta);align-items:center;justify-content:center;vertical-align:-4px}
+.boton:before{content:"";border-left:7px solid var(--tinta);border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;margin-left:2px}
+.destacado{background:var(--salvia);color:#fff;border:0}
+.destacado .ico{background:rgba(255,255,255,.16)}
+.destacado .ico svg{stroke:#fff}
+.destacado .nota{color:rgba(255,255,255,.8)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;background:var(--tinta);color:#fff;text-decoration:none;border-radius:12px;padding:14px;font-weight:600;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn.claro{background:#fff;color:var(--tinta)}
+.sos{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.25)}
+.sos b{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:34px;line-height:1}
+ol.cerca{list-style:none;counter-reset:c}
+ol.cerca li{counter-increment:c;padding:10px 0 10px 30px;border-top:1px solid #EEE8DC;position:relative}
+ol.cerca li:first-child{border-top:0;padding-top:0}
+ol.cerca li:before{content:counter(c);position:absolute;left:0;font-family:"Fraunces",Georgia,serif;font-style:italic;color:var(--laton);font-size:18px;line-height:1.4}
+ol.cerca li:first-child:before{top:-3px}
+ol.cerca .det{display:block;font-size:14px;color:var(--gris)}
+.pie{text-align:center;margin-top:30px;color:var(--gris);font-size:14px}
+.pie .gr{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:20px;color:var(--tinta);display:block;margin-bottom:4px}
+.franja{height:6px;background:linear-gradient(90deg,var(--roble),#cfae80 40%,var(--roble))}
+
+/* idiomas */
+html:not([lang="en"]) [lang-en],html[lang="en"] [lang-es]{display:none!important}
+</style>
+</head>
+<body>
+<div class="w">
+
+  <div class="cab">
+    <div class="logo"><div class="p">PENTHOUSE</div><div class="m">La Merced</div></div>
+    <div class="idioma" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es" aria-pressed="true">ES</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <h1><span lang-es>Bienvenidos <em>a casa</em></span><span lang-en>Welcome <em>home</em></span></h1>
+  <p class="sub"><span lang-es>Todo lo que necesitas durante tu estancia, siempre al día.</span><span lang-en>Everything you need during your stay, always up to date.</span></p>
+
+  <nav class="indice" aria-label="Índice">
+    <a href="#horarios"><span lang-es>Horarios</span><span lang-en>Times</span></a>
+    <a href="#casa"><span lang-es>La casa</span><span lang-en>House rules</span></a>
+    <a href="#wifi">WiFi</a>
+    <a href="#parking">Parking</a>
+    <a href="#cerca"><span lang-es>Cerca</span><span lang-en>Nearby</span></a>
+    <a href="#ayuda"><span lang-es>Ayuda</span><span lang-en>Help</span></a>
+  </nav>
+
+  <section id="horarios">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span lang-es>Horarios</span><span lang-en>Times</span></h2>
+    <div class="horas">
+      <div class="hora"><b>15:00</b><span lang-es>Entrada</span><span lang-en>Check-in</span></div>
+      <div class="hora"><b>12:00</b><span lang-es>Salida</span><span lang-en>Check-out</span></div>
+    </div>
+    <p lang-es><b>Al salir</b>, cierra la puerta del piso pulsando <span class="boton" aria-label="botón de cerrar"></span> en el panel de la Nuki, en el marco de la puerta.</p>
+    <p lang-en><b>When you leave</b>, lock the apartment door by pressing <span class="boton" aria-label="lock button"></span> on the Nuki panel, on the door frame.</p>
+    <p class="nota" lang-es>El enlace para abrir la puerta te llega por WhatsApp antes de tu llegada y funciona desde las 15:00 del primer día hasta las 12:00 del último.</p>
+    <p class="nota" lang-en>Your door link arrives by WhatsApp before you arrive. It works from 3 pm on your first day until 12 noon on your last.</p>
+  </section>
+
+  <section id="casa">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg></span><span lang-es>La casa</span><span lang-en>House rules</span></h2>
+    <ul class="lista" lang-es>
+      <li><b>No se fuma</b> dentro del piso.</li>
+      <li><b>Sin fiestas ni eventos.</b></li>
+      <li><b>Silencio de 22:00 a 8:00.</b> Es un edificio de vecinos en pleno centro histórico.</li>
+      <li><b>Mascotas bienvenidas</b>, sin coste. Te pedimos que no se suban a camas ni sofá y que no se queden solas mucho rato.</li>
+    </ul>
+    <ul class="lista" lang-en>
+      <li><b>No smoking</b> inside the apartment.</li>
+      <li><b>No parties or events.</b></li>
+      <li><b>Quiet hours 10 pm – 8 am.</b> This is a residential building in the old town.</li>
+      <li><b>Pets are welcome</b>, free of charge. Please keep them off the beds and sofa and don't leave them alone for long.</li>
+    </ul>
+  </section>
+
+  <section id="wifi">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r=".9"/></svg></span>WiFi</h2>
+    <p lang-es>La red y la clave están en el cartel enmarcado del piso. Escanea su QR y el móvil se conecta solo.</p>
+    <p lang-en>The network name and password are on the framed sign in the apartment. Scan its QR code and your phone connects automatically.</p>
+  </section>
+
+  <section id="parking">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/></svg></span>Parking</h2>
+    <p lang-es><b>Si tu reserva incluye parking</b>, tienes una plaza en el garaje del propio edificio. Las instrucciones te llegan por WhatsApp.</p>
+    <p lang-en><b>If your booking includes parking</b>, you have a space in the building's own garage. You'll get the instructions by WhatsApp.</p>
+    <p lang-es><b>Si no, o si vienes con un segundo coche:</b> Parking Plaza de la Merced, C/ Refino 16. Abre 24 h y está a unos 3 minutos andando.</p>
+    <p lang-en><b>If not, or for a second car:</b> Parking Plaza de la Merced, C/ Refino 16. Open 24 h, about a 3-minute walk.</p>
+    <a class="btn" href="https://maps.google.com/?q=Parking+Plaza+de+la+Merced,+Calle+Refino+16,+M%C3%A1laga" target="_blank" rel="noopener"><span lang-es>Abrir en el mapa</span><span lang-en>Open in Maps</span></a>
+  </section>
+
+  <section id="cerca">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span lang-es>A un paseo</span><span lang-en>Nearby</span></h2>
+    <ol class="cerca">
+      <li>Plaza de la Merced<span class="det" lang-es>Casa natal de Picasso</span><span class="det" lang-en>Picasso's birthplace</span></li>
+      <li>Museo Picasso Málaga</li>
+      <li><span lang-es>Teatro Romano y Alcazaba</span><span lang-en>Roman Theatre &amp; Alcazaba</span></li>
+      <li><span lang-es>Catedral de Málaga</span><span lang-en>Málaga Cathedral</span></li>
+      <li>Calle Larios</li>
+    </ol>
+  </section>
+
+  <section id="ayuda" class="destacado">
+    <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5c0 8 7 15 15 15l1.5-3.5-4-2-2 2c-2.5-1-4.5-3-5.5-5.5l2-2-2-4z"/></svg></span><span lang-es>¿Necesitas algo?</span><span lang-en>Need help?</span></h2>
+    <p lang-es>Escríbenos por WhatsApp y te contestamos lo antes posible.</p>
+    <p lang-en>Message us on WhatsApp and we'll get back to you as soon as possible.</p>
+    <a class="btn claro" href="https://wa.me/34672778568" target="_blank" rel="noopener">WhatsApp · +34 672 77 85 68</a>
+    <div class="sos"><b>112</b><div><span lang-es>Emergencias (policía, ambulancia, bomberos)</span><span lang-en>Emergencies (police, ambulance, fire)</span></div></div>
+  </section>
+
+  <p class="pie"><span class="gr"><span lang-es>Gracias por cuidar nuestra casa</span><span lang-en>Thank you for looking after our home</span></span>Penthouse La Merced · Málaga</p>
+</div>
+<div class="franja"></div>
+
+<script>
+(function(){
+  var KEY="plm-idioma",btns=document.querySelectorAll(".idioma button");
+  function pon(l){document.documentElement.lang=l;btns.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});try{localStorage.setItem(KEY,l)}catch(e){}}
+  var g=null;try{g=localStorage.getItem(KEY)}catch(e){}
+  pon(g||((navigator.language||"es").toLowerCase().indexOf("es")===0?"es":"en"));
+  btns.forEach(function(b){b.addEventListener("click",function(){pon(b.dataset.l)})});
+})();
+</script>
+</body>
+</html>
